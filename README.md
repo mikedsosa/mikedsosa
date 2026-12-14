@@ -15,8 +15,8 @@ More of the story: [mikedsosa.com/about](https://mikedsosa.com/about)
 
 | Certification | Issuer | Status |
 | --- | --- | --- |
-| CISSP | ISC2 | Held |
-| PMP | PMI | Held |
+| [CISSP](https://www.credly.com/badges/7fb8b224-c753-4857-976b-56080d4fab37) | ISC2 | Earned |
+| [PMP](https://www.credly.com/badges/f0d4e22e-3b29-49fa-8c11-f219687eae58) | PMI | Earned |
 | [AWS Certified Solutions Architect - Professional](https://www.credly.com/badges/541fa9a0-6c18-43d2-93fd-51b28b98c167) | AWS | Earned |
 | [AWS Certified Security - Specialty](https://www.credly.com/badges/e824c028-889a-4458-be99-b82c908444d6) | AWS | Earned |
 | [Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/users/mikesosa-5273/transcript/vpz2t1m2lzm3yj7) | Microsoft | Earned |

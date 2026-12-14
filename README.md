@@ -15,12 +15,17 @@ More of the story: [mikedsosa.com/about](https://mikedsosa.com/about)
 
 | Certification | Issuer | Status |
 | --- | --- | --- |
-| CISSP | ISC2 | Held |
-| PMP | PMI | Held |
+| [CISSP](https://www.credly.com/badges/7fb8b224-c753-4857-976b-56080d4fab37) | ISC2 | Earned |
+| [PMP](https://www.credly.com/badges/f0d4e22e-3b29-49fa-8c11-f219687eae58) | PMI | Earned |
 | [AWS Certified Solutions Architect - Professional](https://www.credly.com/badges/541fa9a0-6c18-43d2-93fd-51b28b98c167) | AWS | Earned |
 | [AWS Certified Security - Specialty](https://www.credly.com/badges/e824c028-889a-4458-be99-b82c908444d6) | AWS | Earned |
 | [Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/users/mikesosa-5273/transcript/vpz2t1m2lzm3yj7) | Microsoft | Earned |
 | [Microsoft Certified: Cloud and AI Security Engineer Associate](https://learn.microsoft.com/en-us/users/mikesosa-5273/transcript/vpz2t1m2lzm3yj7) | Microsoft | Earned |
+| [CompTIA SecurityX](https://www.credly.com/badges/0b5296a1-f9b7-454d-880f-fefc9e5b82ec) | CompTIA | Earned |
+| [CompTIA PenTest+](https://www.credly.com/badges/29113f9f-8f07-4bea-983a-d6c8ec8d2162) | CompTIA | Earned |
+| [CompTIA Security+](https://www.credly.com/badges/5a1aaf67-09ee-47b0-8204-a1fb91ebb951) | CompTIA | Earned |
+| [CompTIA Network Vulnerability Assessment Professional (CNVP)](https://www.credly.com/badges/f4e05e30-451d-4a34-a2f5-53556894fe0e) | CompTIA | Earned |
+| [Cisco CCNA](https://www.credly.com/badges/095a6222-150c-4b1b-b853-0212dc1b18e0) | Cisco | Earned |
 
 ## Featured projects
 
